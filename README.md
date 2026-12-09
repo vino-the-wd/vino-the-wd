@@ -12,7 +12,7 @@
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/t-vinothini-a4897b299)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinodeja@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vinothinisumi)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vino-the-wd)
  
 </div>
  
@@ -69,27 +69,7 @@ A responsive web-based food ordering application built with **React.js**.
  
 ---
  
-## 💼 Internship
- 
-**Prompt Engineering for Web Development**, Eezytutorials
-📅 15 days, June 2026
- 
----
- 
-## 🎓 Education
- 
-| Degree | Institution | Year |
-|---|---|---|
-| **Master of Computer Applications (MCA)** | Karpagam Academy of Higher Education, Coimbatore | 2025 – 2027 |
-| **Bachelor of Commerce (B.Com)** | Bon Secours College for Women, Thanjavur | 2022 – 2025 |
- 
----
- 
-## 🌟 Soft Skills
- 
-`Teamwork` `Collaboration` `Punctuality` `Communication` `Adaptability` `Time Management`
- 
----
+
  
 ## 📊 GitHub Stats
  
