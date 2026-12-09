@@ -1,18 +1,18 @@
-<!-- Save this as README.md in a PUBLIC repo named exactly your GitHub username (e.g. github.com/YOUR_USERNAME/YOUR_USERNAME) -->
+<!-- Save this as README.md in a PUBLIC repo named exactly: vinothinisumi (github.com/vinothinisumi/vinothinisumi) -->
  
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Hey%2C%20I'm%20YOUR%20NAME&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Your%20Role%20%E2%80%A2%20Your%20Focus%20Area&descAlignY=58&descSize=16" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=180&section=header&text=Hey%2C%20I'm%20Vinothini%20T&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=MERN%20Stack%20Developer%20%E2%80%A2%20MCA%20Student&descAlignY=58&descSize=16" alt="header" />
  
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Building+things+that+(mostly)+work;Turning+coffee+into+clean+code;Always+learning%2C+always+shipping" alt="Typing SVG" />
+<a href="https://github.com/vinothinisumi">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=MERN+Stack+Developer+in+the+making;Turning+ideas+into+React+apps;Coffee+%E2%86%92+Code+%E2%86%92+Commit+%E2%86%92+Repeat" alt="Typing SVG" />
 </a>
  
 <br/>
  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://your-site.com)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/t-vinothini-a4897b299)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinodeja@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vinothinisumi)
  
 </div>
  
@@ -20,13 +20,15 @@
  
 ## 👋 About Me
  
-I'm a **[MERN Stack Developer]** based in **Coimbatore, India** 🇮🇳, passionate about **[web apps]**.
+MCA student with a **B.Com** background and a big passion for **web development** 🚀
+I build with **JavaScript and the MERN stack**, work with **MySQL**, and have hands-on experience creating **React.js applications**.
+I'm eager to contribute to real-world projects, build innovative solutions, and grow as a **Software Developer**.
  
-- 🔭 Currently working on **[project name]**: *one-line description*
-- 🌱 Currently learning **[tech/skill]**
-- 🤝 Open to collaborating on **[type of projects]**
-- 💬 Ask me about **[topic 1]**, **[topic 2]**
-- ⚡ Fun fact: **[something memorable, e.g. I debug best at 2 AM]**
+- 📍 Based in **Coimbatore, Tamil Nadu, India** 🇮🇳
+- 🎓 Pursuing **MCA** at Karpagam Academy of Higher Education
+- 🔭 Currently building an **Online Food Delivery Platform** with React.js
+- 🤖 Explored **Prompt Engineering for Web Development** (internship, June 2026)
+- 🤝 Looking for opportunities to work on real-world projects
  
 ---
  
@@ -34,11 +36,58 @@ I'm a **[MERN Stack Developer]** based in **Coimbatore, India** 🇮🇳, passio
  
 <div align="center">
  
-<img src="https://skillicons.dev/icons?i=js,ts,python,react,nodejs,html,css,tailwind,git,github,docker,mongodb,postgres,vscode,figma&theme=dark" alt="skills" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,mysql,java,c,git,github&theme=dark" alt="skills" />
  
 </div>
  
-> Swap the icon list above for your own. Full list of icon names: [skillicons.dev](https://skillicons.dev)
+| Area | What I work with |
+|---|---|
+| 🎨 **HTML** | Semantic markup, forms & validation, tables, media elements, accessibility basics |
+| 💅 **CSS** | Flexbox, Grid, media queries, animations, CSS variables, mobile-first responsive layouts |
+| ⚡ **JavaScript (ES6+)** | DOM manipulation, events, destructuring, promises, async/await, Fetch API |
+| ⚛️ **React.js** | Functional components, props & state, Hooks (`useState`, `useEffect`, `useContext`), React Router, API integration, reusable components |
+| 🟢 **Node.js** | Server-side JavaScript, npm packages, async programming, REST API backends |
+| 🚂 **Express.js** | Routing, middleware, REST APIs, error handling, CORS, database connection |
+| 🍃 **MongoDB** | NoSQL, Mongoose schemas, CRUD operations, querying, indexing, aggregation |
+| 🗄️ **Databases** | MongoDB, MySQL |
+| ☕ **Other languages** | Java, C |
+| 🔧 **Tools** | Git, GitHub |
+ 
+---
+ 
+## 🚀 Project
+ 
+### 🍔 Online Food Delivery Platform *(in progress)*
+ 
+A responsive web-based food ordering application built with **React.js**.
+ 
+- Browse restaurants
+- Manage cart
+- Place orders with real-time order processing
+ 
+`React.js` `JavaScript` `Responsive UI`
+ 
+---
+ 
+## 💼 Internship
+ 
+**Prompt Engineering for Web Development**, Eezytutorials
+📅 15 days, June 2026
+ 
+---
+ 
+## 🎓 Education
+ 
+| Degree | Institution | Year |
+|---|---|---|
+| **Master of Computer Applications (MCA)** | Karpagam Academy of Higher Education, Coimbatore | 2025 – 2027 |
+| **Bachelor of Commerce (B.Com)** | Bon Secours College for Women, Thanjavur | 2022 – 2025 |
+ 
+---
+ 
+## 🌟 Soft Skills
+ 
+`Teamwork` `Collaboration` `Punctuality` `Communication` `Adaptability` `Time Management`
  
 ---
  
@@ -46,37 +95,23 @@ I'm a **[MERN Stack Developer]** based in **Coimbatore, India** 🇮🇳, passio
  
 <div align="center">
  
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="top langs" />
- 
-<br/>
- 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="streak" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=vinothinisumi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinothinisumi&layout=compact&theme=tokyonight&hide_border=true" alt="top langs" />
  
 </div>
  
 ---
  
-## 🚀 Featured Projects
- 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Project One**](https://github.com/YOUR_USERNAME/project-one) | Short, outcome-focused description | `React` `Node.js` |
-| [**Project Two**](https://github.com/YOUR_USERNAME/project-two) | Short, outcome-focused description | `Python` `FastAPI` |
-| [**Project Three**](https://github.com/YOUR_USERNAME/project-three) | Short, outcome-focused description | `TypeScript` |
- 
----
- 
-## 🎯 Currently Hacking On
+## 🎯 Quick Snapshot
  
 ```js
-const me = {
-  name: "YOUR NAME",
-  role: "Your Role",
+const vinothini = {
+  role: "MERN Stack Developer",
   location: "Coimbatore, India",
-  currentFocus: ["thing one", "thing two"],
-  coffeeLevel: "dangerously high ☕",
-  lookingFor: "interesting problems to solve",
+  education: ["MCA (2025–2027)", "B.Com (2022–2025)"],
+  stack: ["MongoDB", "Express", "React", "Node.js", "MySQL"],
+  currentlyBuilding: "Online Food Delivery Platform",
+  lookingFor: "real-world projects & growth as a Software Developer",
 };
 ```
  
@@ -86,7 +121,7 @@ const me = {
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" alt="footer" />
  
-*If you made it this far, you deserve a ⭐. Thanks for stopping by!*
+*Thanks for stopping by! Let's connect and build something cool.* ✨
  
 </div>
  
