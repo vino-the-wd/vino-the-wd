@@ -13,7 +13,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
 [![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://your-site.com)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
-[![Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOUR_HANDLE)
  
 </div>
  
@@ -21,7 +20,7 @@
  
 ## 👋 About Me
  
-I'm a **[your role]** based in **Coimbatore, India** 🇮🇳, passionate about **[your interests, e.g. web apps, AI, open source]**.
+I'm a **[MERN Stack Developer]** based in **Coimbatore, India** 🇮🇳, passionate about **[web apps]**.
  
 - 🔭 Currently working on **[project name]**: *one-line description*
 - 🌱 Currently learning **[tech/skill]**
